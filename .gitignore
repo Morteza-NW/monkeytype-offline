@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+desktop/runtime/
+desktop/release/
+frontend/dist/
+
+# local data / env
+.data/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

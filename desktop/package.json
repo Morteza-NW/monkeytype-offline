@@ -1,0 +1,44 @@
+{
+  "name": "monkeytype-offline-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline desktop edition of Monkeytype",
+  "license": "GPL-3.0",
+  "main": "main.mjs",
+  "scripts": {
+    "runtime": "node copy-runtime.mjs",
+    "start": "node copy-runtime.mjs && electron .",
+    "pack": "node copy-runtime.mjs && electron-builder --dir",
+    "dist": "node copy-runtime.mjs && electron-builder"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.monkeytype.offline",
+    "productName": "Monkeytype Offline",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.mjs",
+      "runtime/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "dir"
+      ],
+      "icon": "runtime/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "asar": false
+  },
+  "author": "Monkeytype Offline contributors"
+}

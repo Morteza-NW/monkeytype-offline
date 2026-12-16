@@ -1,0 +1,16 @@
+packages:
+  - frontend
+  - packages/*
+
+allowBuilds:
+  "@firebase/util": true
+  "@fortawesome/fontawesome-free": true
+  "@parcel/watcher": true
+  core-js: true
+  esbuild: true
+
+overrides:
+  "postcss": "8.5.8"
+engineStrict: false
+saveExact: true
+savePrefix: ""
