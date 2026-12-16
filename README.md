@@ -23,13 +23,13 @@ Monkeytype Offline is a fork of the GPL-3.0 licensed Monkeytype source. The typi
 
 ## Download & install (Windows)
 
-Builds are published on the [Releases](/releases) page:
+Builds are published on the [Releases](https://github.com/Morteza-NW/monkeytype-offline/releases) page:
 
-1. Download `Monkeytype Offline Setup x.y.z.exe`.
+1. Download `Monkeytype-Offline-Setup-<version>.exe`.
 2. Run it and follow the installer.
 3. Launch **Monkeytype Offline** from the Start Menu or desktop shortcut.
 
-There is also a portable build (`win-unpacked`) in the release assets if you prefer not to install.
+There is also a portable build, `Monkeytype-Offline-<version>-Portable.zip`, in the release assets if you prefer not to install: extract it anywhere and run `win-unpacked\Monkeytype Offline.exe`.
 
 Your data is stored in:
 
